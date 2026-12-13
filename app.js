@@ -8,8 +8,6 @@
   const msg = t => $("msg").textContent = t;
 
   // clock
-  const tick = () => { const d = new Date(); $("clock").textContent = String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); };
-  tick(); setInterval(tick, 5000);
 
   // camera
   async function startCam() {
