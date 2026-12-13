@@ -132,7 +132,7 @@
   $("handle").onclick = () => $("sheet").classList.toggle("min");
   document.addEventListener("click", e => { if (e.target.closest(".sw,.round,.seg a,.go,.chip")) navigator.vibrate && navigator.vibrate(8); });
   document.addEventListener("gesturestart", e => e.preventDefault());
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+  if ("serviceWorker" in navigator) { navigator.serviceWorker.getRegistrations().then(r => r.forEach(x => x.unregister())); if (window.caches) caches.keys().then(k => k.forEach(x => caches.delete(x))); }
   // focus mode
   const focus = on => document.body.classList.toggle("focus", on);
   $("focusBtn").onclick = () => focus(true); $("unfocus").onclick = () => focus(false);
@@ -154,5 +154,5 @@
   stage.onpointerup = stage.onpointercancel = up;
   stage.addEventListener("wheel", e => { if (S.lock || !src) return; e.preventDefault(); S.zoom = Math.max(10, Math.min(500, S.zoom * (e.deltaY < 0 ? 1.06 : .94))); sync(); }, { passive: false });
 
-  sync(); startCam();
+  sync(); msg("v3 ready. Tap + PHOTO to begin."); startCam();
 })();

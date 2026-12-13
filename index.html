@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <div class="stage" id="stage">
@@ -79,6 +79,9 @@
 
 <button class="unfocus" id="unfocus" aria-label="Exit focus mode"></button>
 <input type="file" id="file" accept="image/*" hidden>
-<script src="app.js"></script>
+<script>
+addEventListener("error",e=>{var b=document.createElement("pre");b.style.cssText="position:fixed;left:8px;right:8px;top:70px;z-index:99;background:#232623;color:#ebefe3;padding:10px;border-radius:14px;font:12px monospace;white-space:pre-wrap";b.textContent="Error: "+e.message+" ("+(e.filename||"").split("/").pop()+":"+e.lineno+")";document.body.appendChild(b)});
+</script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

@@ -16,7 +16,7 @@ A camera-based tracing tool for artists. Load a reference photo, ghost it over a
 - Screen stays awake while you draw; settings are remembered
 
 ## Built for phones
-Bottom sheet with VIEW, IMAGE and TOOLS tabs, big touch targets, a drag-handle to collapse the controls, a thumb-reach "hold to peek" button, haptic taps, and safe-area support. Installable as a full-screen app (PWA): open the Pages link, then Share → Add to Home Screen.
+Bottom sheet with VIEW, IMAGE and TOOLS tabs, big touch targets, a drag-handle to collapse the controls, a thumb-reach "hold to peek" button, haptic taps, and safe-area support. Installable as a full-screen app: open the Pages link, then Share → Add to Home Screen.
 
 ## Run
 Camera access needs HTTPS or localhost:
